@@ -1,0 +1,139 @@
+@media only  screen and (min-width:200px) and (max-width:575px) {
+   header{
+    flex-direction: column;
+    align-items: stretch;
+gap: 15px;
+padding: 10px;   
+} 
+   .headerLeft{
+    justify-content: center;
+   }
+.logo{
+    padding: 10px;
+}
+.headerAddress{
+    padding: 10px;
+}
+.headerAddress p{
+    font-size: 12px;
+}
+.headerAddress  h3{
+    font-size: 15px;
+}
+.searchBox button{
+    padding: 10px;
+}
+.headerBtn{
+    position: fixed;
+    width: 100%;
+    background-color: white;
+    margin-right: 0px;
+    justify-content: center;
+    bottom: 0;
+}
+.bannerSection{
+    display: none;
+}
+.orderBanner{
+    padding: 10px;
+    flex-direction: column;
+}
+.categoryItems{
+    flex-basis: 25%;
+}
+.productItems{
+    flex-basis: 49%;
+}
+
+.productSection{
+padding: 30px 10px;
+}
+footer{
+padding-top: 0px;
+}
+.footer-mid-row1{
+    padding: 10px;
+    flex-direction: column;
+}
+.FooterLinks-List li{
+    flex-basis: 48%;
+}
+.footer-mid-row3 {
+    padding: 10px 0px ;
+}
+.footer-mid-row2{
+    flex-direction: column;
+    gap: 20px;
+}
+}
+
+
+@media only  screen and (min-width:576px) and (max-width:1000px) {
+   header{
+    flex-direction: column;
+    align-items: stretch;
+gap: 15px;
+padding: 10px;   
+} 
+   .headerLeft{
+    justify-content: center;
+   }
+.logo{
+    padding: 10px;
+}
+
+.headerAddress{
+    padding: 10px;
+}
+.headerAddress p{
+    font-size: 24px;
+}
+.headerAddress  h3{
+    font-size: 22px;
+}
+.searchBox button{
+    padding: 28px;
+}
+.headerBtn{
+    position: fixed;
+    width: 100%;
+    margin-right: 0px;
+    justify-content: center;
+    bottom: 0;
+    background-color: white;
+  
+}
+.bannerSection{
+    display: none;
+}
+.orderBanner{
+    padding: 10px;
+    flex-direction: column;
+}
+.categoryItems{
+    flex-basis: 25%;
+}
+.productItems { 
+      flex-basis: calc(100% / 3 - 20px)
+}
+.productSection{
+    padding: 30px 10px;
+}
+footer{
+padding-top: 0px;
+}
+.footer-mid-row1{
+    padding: 10px;
+    flex-direction: column;
+}
+.FooterLinks-List li{
+    flex-basis: 48%;
+}
+.footer-mid-row3{
+    padding: 10px 0px;
+}
+.footer-mid-row2{
+    gap: 20px;
+    flex-direction: column;
+}
+}
